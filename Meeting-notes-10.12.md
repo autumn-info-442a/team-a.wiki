@@ -15,4 +15,4 @@ Meet with instructor about features that we have
   * Are they struggling with entering information about devices?
   * Are donors getting agency? --> It is important to know what information they want to see to decide what organizations they want to donate to
 * Choose a bias of what need is defined as
-* Specification: why are we designing something a certain way? What screens are needed and why? It is a road map for what we're building
+* **Specification:** why are we designing something a certain way? What screens are needed and why? It is a road map for what we're building
