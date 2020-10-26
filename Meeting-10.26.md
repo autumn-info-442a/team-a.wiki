@@ -1,6 +1,9 @@
 # Attendees:
-Suyash Ahuja
+
+Suyash Ahuja 
+
 Ashlea Lau
+
 Joanna Tan
 
 # Agenda:
