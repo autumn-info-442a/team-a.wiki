@@ -20,3 +20,15 @@ Go through HW 4 and divide tasks (Developer leads)
 6. Document should be consistent and clear
 
 ## Instructor's feedback:
+1. Definition of components 
+* Higher level organization of code
+* Architecture → figuring out high level shared responsibility
+* Component: model that takes a lot of data (data storage / data retrieval)
+* Single responsibility encompassing one set of functionality
+2. Our example of component (organisation cards)
+* Up to us. Should make sense. Have a clear definition of responsibilities, the data they store, etc.
+* Should store and retrieve data. - some component for it. 
+3. Difference between client and server
+* Server responds to http requests, delivers information. RESPONDING REQUESTS
+* Client is the computer that is making the requests. MAKING REQUESTS
+
