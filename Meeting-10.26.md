@@ -15,3 +15,5 @@ Go through HW 4 and divide tasks (Developer leads)
 4. Turn it into pseudo code
 5. Developer updates the team about their preferred language to write the code
 6. Document should be consistent and clear
+
+## Instructor's feedback:
