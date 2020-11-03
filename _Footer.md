@@ -15,4 +15,4 @@ Start writing down requirements for HW5.
 Decide who is going to take ownership of what task. 
 Divide components based on ownership.
 Spread the workload as much as possible.
-Define milestones. 
+Define milestones - might write down before Wednesday's class
