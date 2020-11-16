@@ -5,9 +5,9 @@
 * Joanna Tan
 
 ## Agenda: 
-Meet with instructor about the progress
-Discuss with teammates the progress on code
-Discuss the virtual meeting space
+* Meet with instructor about the progress
+* Discuss with teammates the progress on code
+* Discuss the virtual meeting space
 
 ## Agenda notes:
 Set up the router
