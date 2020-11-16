@@ -10,8 +10,8 @@
 * Discuss the virtual meeting space
 
 ## Agenda notes:
-Set up the router
-Set up the landing page
-Need to make the links work 
+* Set up the router
+* Set up the landing page
+* Need to make the links work 
 
 ### Feedback from instructor
