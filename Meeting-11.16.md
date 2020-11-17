@@ -15,3 +15,9 @@
 * Need to make the links work 
 
 ### Feedback from instructor
+Revise homework 5 - how you will verify something. how you will know what is true. 
+Pay close attention to examples that are presented. 
+A clear requirement is not enough to support testing. Requirement is what needs to be true and steps are what need to follow for the test. 
+Input screen requirements because responsiveness is highly sensitive. 
+
+
